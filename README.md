@@ -14,7 +14,7 @@
 - **Institutional lifecycle and student progression intelligence**.  
 - **Data-driven analysis** for financial, operational and strategic planning.
  
-***Governed AI & Knowledge Architecture***  Designing AI systems that can retrieve, evaluate and use organizational knowledge within defined operating boundaries.    
+***Governed AI & Knowledge Architecture***  
 - **Autonomous Data-to-Intelligence Engine**: Agent-driving workflow that connects data ingestion, engineering, validation, analytical computation and local LLM-generated narratives to produce decision-ready intelligence.
 - **Agentic RAG**: Planning, source selection, iterative retrieval and evidence-grounded response evaluation.    
 - **Governed Knowledge Architecture**: Prioritizing internal organizational context, approved external knowledge and model knowledge.
