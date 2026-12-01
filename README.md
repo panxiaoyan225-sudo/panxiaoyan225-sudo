@@ -2,13 +2,13 @@
 ## 🛠️ What I Build  
 > Pipeline → Trusted data → Analytics → Foresight → Governed AI → Decision
 
-***Data Engineering & Automation***   Building reliable data workflows that connect ingestion, transformation, validation and delivery.  
+***Data Engineering & Automation***  
 - **Automated ETL/ELT pipelines** using Python, SQL, Docker and Airflow.     
 - **CI/CD orchestration** using Azure DevOps and GitHub Actions.      
 - **API-based** data ingestion, data validation and workflow monitoring.    
 - **Databricks implementations** using Python, Pandas, SQL and PySpark.
 
-***Analytics & Predictive Intelligence*** Turning historical and longitudinal data into validated analysis, forecasts and decision support.      
+***Analytics & Predictive Intelligence*** 
 - **Statistical modelling and time-series forecasting**.  
 - **Predictive analytics and temporal validation**. 
 - **Institutional lifecycle and student progression intelligence**.  
