@@ -16,7 +16,7 @@
  
 ***Governed AI & Knowledge Architecture***  
 - **Autonomous Data-to-Intelligence Engine**: Agent-driving workflow transforming source data into decision-ready intelligence.
-- **Governed Knowledge Architecture**: Prioritizing internal organizational context, approved external knowledge and model knowledge.
+- **Governed Knowledge Architecture_Agentic RAG**: Prioritizing internal organizational context, approved external knowledge and model knowledge.
 - **Evidence-Governed Generation**: Separating numerical computation from language generation, ensuring LLM outputs are grounded in validated analytical results rather than independently generated figures.       
 - **Human–AI Operating Systems**: Coordinating autonomous agents with defined responsibilities, oversight and human accountability.   
 
