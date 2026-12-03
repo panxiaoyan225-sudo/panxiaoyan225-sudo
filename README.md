@@ -15,7 +15,7 @@
 - **Data-driven analysis** for financial, operational and strategic planning.
  
 ***Governed AI & Knowledge Architecture***  
-- **Autonomous Data-to-Intelligence Engine**: agent-driven workflow from source data to decision-ready intelligence.
+- **Agentic Data-to-Intelligence Engine**: agent-driven workflow from source data to decision-ready intelligence.
 - **Governed Knowledge Architecture**: agentic RAG that answers from organizational evidence.
 - **Evidence-Governed Generation**: computation stays in code; the LLM explains validated results and doesn't invent figures.     
 - **Human–AI Operating Systems**: agents with defined roles, oversight, and a named human owner. 
