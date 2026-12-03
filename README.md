@@ -15,20 +15,21 @@
 - **Data-driven analysis** for financial, operational and strategic planning.
  
 ***Governed AI & Knowledge Architecture***  
-- **Autonomous Data-to-Intelligence Engine**: Agent-driving workflow transforming source data into decision-ready intelligence.
-- **Agentic RAG-Governed Knowledge Architecture**: From Organizational Knowledge to Evidence-Grounded Answers.
-- **Evidence-Governed Generation**: Separating numerical computation from language generation, ensuring LLM outputs are grounded in validated analytical results rather than independently generated figures.       
-- **Human–AI Operating Systems**: Coordinating autonomous agents with defined responsibilities, oversight and human accountability.   
+- **Autonomous Data-to-Intelligence Engine**: agent-driven workflow from source data to decision-ready intelligence.
+- **Governed Knowledge Architecture**: agentic RAG that answers from organizational evidence.
+- **Evidence-Governed Generation**: computation stays in code; the LLM explains validated results and doesn't invent figures.     
+- **Human–AI Operating Systems**: agents with defined roles, oversight, and a named human owner. 
 
 
 ---
-###  Engineering Principles
-Trustworthy data before sophisticated models.  
-Evidence before generated answers.  
-Automation with validation and monitoring.     
-Agent autonomy within defined boundaries.   
-Human accountability for consequential decisions. 
+###  How I Build
+I fix the data before I touch the model.  
+I trust a number only when I can trace it.  
+Pipelines run clean, fail loud, and leave a trail.  
+Agents work inside limits I set.  
+AI can execute work. Only humans can own the consequences.  
 
+[**Portfolio: xiaoyanpan.com**](https://xiaoyanpan.com/)
 <div align="center"> </div>
 
 
