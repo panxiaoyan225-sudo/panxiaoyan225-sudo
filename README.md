@@ -15,8 +15,8 @@
 - **Data-driven analysis** for financial, operational and strategic planning.
  
 ***Governed AI & Knowledge Architecture***  
-- **Agentic Data-to-Intelligence Engine**: agent-driven workflow from fragmented data into governed, decision-ready insights
-- **Governed Knowledge Architecture**: responsibilities, defined boundaries, and human authority turn knowledge into trusted action
+- **Agentic Data-to-Intelligence Engine**: agent-driven workflow from fragmented data into governed, decision-ready intelligence.
+- **Governed Knowledge: Beyond RAG**: shifting agents from task executors into experiential partners that reason, decide, and act.
 - **Evidence-Governed Generation**: computation stays in code; the LLM explains validated results and doesn't invent figures.     
 - **Human–AI Operating Systems**: agents with defined roles, oversight, and a named human owner. 
 
