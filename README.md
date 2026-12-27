@@ -15,7 +15,7 @@
 - **Data-driven analysis** for financial, operational and strategic planning.
  
 ***Governed AI & Knowledge Architecture***  
-- **Beyond RAG: Dual-Store Agentic System**: shifting agents from task executors into self-improving partners that reason, decide, and act.
+- **Dual-Store Agentic System**: shifting agents from task executors into self-improving partners that reason, decide, and act.
 - **Agentic Data-to-Intelligence Engine**: agent-driven workflow from fragmented data into governed, decision-ready intelligence; Hybrid Streamhouse and Batch Architecture.
 - **Evidence-Governed Generation**: computation stays in code; the LLM explains validated results and doesn't invent figures.     
 - **Human–AI Operating Systems**: agents with defined roles, oversight, and a named human owner. 
